@@ -1,0 +1,8 @@
+OrderID,OrderDate,UnitCost,Price,OrderQty,CostOfSales,Sales,Profit,Channel,PromotionName,ProductName,Manufacturer,ProductSubCategory,ProductCategory,Region,City,Country
+7077,3/18/2013,76.13,59.66,9,684.854709715879,2714.72,2029.86529028412,Store,European Spring Promotion,Contoso SLR Camera M143 Grey,"Contoso, Ltd",Digital SLR Cameras,Cameras and camcorder,Europe,Moscow,Russia
+117,2/23/2012,7.49,12.99,4,29.9670111901971,50.1414,20.1743888098029,Store,European Spring Promotion,Contoso 512MB MP3 Player E51 Blue,"Contoso, Ltd",MP4&MP3,Audio,Europe,Moscow,Russia
+7018,1/11/2012,10.12,159.99,9,91.1010391634061,1395.1128,1304.01176083659,Store,European Spring Promotion,Contoso DVD 9-Inch Player Portable M300 Silver,"Contoso, Ltd",Movie DVD,"Music, Movies and Audio Books",Europe,Moscow,Russia
+140,2/13/2014,0.57,25.69,18,10.3707587388172,462.42,452.049241261183,Store,North America Spring Promotion,NT Bluetooth Stereo Headphones E52 Pink,Northwind Traders,Bluetooth Headphones,Audio,North America,Bellevue,United States
+,1/17/2013,108.50,304,9,976.578991177824,2614.4,1637.82100882218,Online,Asian Spring Promotion,Contoso SLR Camera M143 Grey,"Contoso, Ltd",Digital SLR Cameras,Cameras and camcorders ,Asia,Beijing,China
+58,4/6/2014,77.98,299,24,1871.64069182765,7056.4,5184.75930817235,Online,Asian Summer Promotion,SV Car Video TFT7 M7000 Silver,Southridge Video,Car Video,TV and Video,Asia,Beijing,China
+7085,8/27/2014,154.98,699,10,1549.87253957247,6990,5440.12746042753,Online,No Discount,Adventure Works Laptop15 M1501 Red,Adventure Works,Laptops,Computers,Asia,Beijing,China
